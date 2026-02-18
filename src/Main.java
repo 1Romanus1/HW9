@@ -26,6 +26,7 @@
     public static String fixYo(String str) {
         if (str == null) return null;       // защита от null
         return str.replace("ё", "е");       // возвращаем строку с заменой
+
     }
 }
 
